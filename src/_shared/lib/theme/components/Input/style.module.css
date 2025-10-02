@@ -1,0 +1,38 @@
+/*
+  For more information about these and other available classes,
+  please refer to the Mantine `Input` documentation on the Styles API:
+  https://mantine.dev/core/input/#styles-api
+*/
+
+.wrapper {
+  margin-bottom: unset;
+
+  --input-size: 48px;
+  --input-height: var(--input-size);
+  --input-height-l: var(--input-size);
+  --input-padding-y: 12px;
+  --input-fz: 18px;
+  --input-radius: var(--mantine-radius-md);
+
+  &[data-error] {
+    --input-bd: var(--mantine-color-red-5);
+    --input-color: var(--mantine-color-red-5);
+    --input-placeholder-color: var(--mantine-color-red-5);
+  }
+}
+
+.input {
+  --input-fz: 18px;
+  border: 1px solid var(--input-bd);
+
+  &:focus,
+  &:focus-within {
+    outline: none;
+    --input-bd: var(--mantine-color-gray-5);
+  
+    [data-error] & {
+      --input-bd: var(--mantine-color-red-7);
+      --input-color: var(--mantine-color-red-7);
+    }
+  }
+}

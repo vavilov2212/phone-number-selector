@@ -19,6 +19,10 @@
       }
     ],
     "paths": {
+      "@*": ["./src/*"],
+      "@pages/*": ["./src/_pages/*"],
+      "@features/*": ["./src/_features/*"],
+      "@shared/*": ["./src/_shared/*"],
       "src/*": ["./src/*"]
     }
   },
